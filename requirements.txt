@@ -1,0 +1,10 @@
+numpy
+librosa
+scikit-learn
+matplotlib
+seaborn
+soundfile
+sounddevice
+joblib
+pandas
+PyQt6
